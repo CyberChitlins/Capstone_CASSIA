@@ -7,7 +7,7 @@ with OpenAI-compatible services such as OpenRouter.
 
 1. WordPress admin > Plugins > Add New > Upload Plugin > `capstone-chatbot.zip` > Activate.
 2. Settings > Capstone Chatbot: enter the API address, model ID and API key.
-3. Pages > Add New: call it "Chat" and add a Shortcode block with `[capstone_chatbot]`. Publish.
+3. Pages > Add New: call it "CASSIA Assistant", set its URL slug to `assistant`, and add a Shortcode block with `[capstone_chatbot]`. Publish. InfinityFree blocks addresses containing "chat" (403 error).
 4. W3 Total Cache > Page Cache: never cache the chat page, then purge all caches.
 
 Never put the API key in GitHub, in the page, or in JavaScript. To keep it out

@@ -40,8 +40,9 @@ function capstone_chatbot_shortcode() {
 	}
 
 	$base = plugins_url( '/', dirname( __DIR__ ) . '/capstone-chatbot.php' );
-	wp_enqueue_style( 'capstone-chatbot', $base . 'assets/chat.css', array(), CAPSTONE_CHATBOT_VERSION );
-	wp_enqueue_script( 'capstone-chatbot', $base . 'assets/chat.js', array(), CAPSTONE_CHATBOT_VERSION, true );
+	wp_enqueue_style( 'capstone-chatbot', $base . 'assets/assistant.css', array(), CAPSTONE_CHATBOT_VERSION );
+	wp_enqueue_script( 'capstone-chatbot', $base . 'assets/assistant.js', array(), CAPSTONE_CHATBOT_VERSION, true );
+	// InfinityFree blocks web addresses with "chat" in the file name, so these files avoid it.
 	// Note: the API key is never sent to the page.
 	wp_localize_script( 'capstone-chatbot', 'capstoneChatbot', array(
 		'ajaxUrl'    => admin_url( 'admin-ajax.php' ),

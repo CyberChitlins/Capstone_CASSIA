@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Capstone Chatbot
  * Description: A chatbot page for logged-in users, connected to a hosted Llama model. Use the shortcode [capstone_chatbot].
- * Version: 0.1.0
+ * Version: 0.1.1
  * Requires at least: 6.0
  * Requires PHP: 7.4
  */
@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // This file must be loaded by WordPress.
 }
 
-const CAPSTONE_CHATBOT_VERSION      = '0.1.0';
+const CAPSTONE_CHATBOT_VERSION      = '0.1.1';
 const CAPSTONE_CHATBOT_OPTION       = 'capstone_chatbot_settings';
 const CAPSTONE_CHATBOT_IDLE_MINUTES = 30;   // Log users out after this long without activity.
 const CAPSTONE_CHATBOT_MAX_MESSAGE  = 2000; // Characters in one message.
